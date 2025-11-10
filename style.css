@@ -1,0 +1,119 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+nav{
+    background-color: cornflowerblue;
+    display: grid;
+    padding: 1rem;
+    grid-template-columns: 1fr 2fr ;
+    color: aliceblue;
+    font-size: xx-large;
+}
+ul{
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(4,1fr) ;
+}
+a{
+    text-decoration: none;
+    color: rgb(64, 106, 143);
+}
+header{
+    height: 100vh;
+    background-color: antiquewhite;
+    /* display: grid;
+    grid-template-columns: repeat(3,1fr); */
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 30px;
+}
+div{
+    max-height: 250px;
+    border:2.5px solid grey;
+    text-align:center;
+    transition: 2s;
+    background-color: brown;
+    /* opacity: 0; */
+    /* display: none; */
+    /* visibility: hidden; */
+   
+    width: 33%;
+    padding: 10px;
+    
+    
+}
+div p{
+    max-height: 150px;
+    /* overflow:scroll; */
+}
+div:hover{
+    transform: translatey(100px) scale(1.1);
+    cursor:pointer;
+
+}
+div img{
+    width: 100%;
+}
+div img:hover{
+    transform:rotate(360deg);
+    transition: 2s;
+}
+section{
+    height: 100vh;
+    background:cover/center url("./we\ logo.png") no-repeat;
+    
+}
+
+@media (min-width:300px) and (max-width:699px) {
+    ul{
+        display: none;
+    
+
+    }
+    .menu{
+        display: block;
+    }
+    a{
+        font-size: small;
+    }
+    nav{
+        display: grid;
+        grid-template-columns: 1fr auto;
+        justify-content: space-between;
+    }
+    header{
+        /* grid-template-columns: 1fr; */
+        flex-wrap: wrap;
+    }
+}
+@media (min-width:700px){
+    .menu{
+        display: none;
+    }
+    ul{
+        display: grid;
+    }
+    a{
+        font-size: larger;
+    }
+}
+@media (min-width:700px) and (max-width:900px) {
+    nav{
+        font-size: 1rem;
+
+    }
+    nav b{
+        font-size: 1.5rem;
+    }
+
+}
+@media  (min-width:700px) and (max-width:920px){
+ header{
+    flex-wrap: wrap;
+    /* display: grid;
+    grid-template-columns: 1fr 1fr; */
+ }
+}
+    
